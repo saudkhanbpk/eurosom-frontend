@@ -19,6 +19,10 @@ import AppDeveloper from '../components/hire-developer/components/AppDeveloper';
 
 // Layout with NavigationBar and Footer
 import MainLayout from "../layouts/MainLayout";
+import { createRequire } from 'module';
+
+var require = createRequire(import.meta.url);
+var module = { exports: {} };
 
 export const routes = createBrowserRouter([
   {
